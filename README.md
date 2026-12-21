@@ -94,3 +94,18 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contributing a detector, test or bug 
 The initial release prioritizes a reliable local release gate over breadth. Planned work includes rule configuration, additional ecosystem-specific checks, validated code scanning integration and documented comparison against established tools. See [roadmap](docs/roadmap.md).
 
 Licensed under the [MIT License](LICENSE). Independent project; not affiliated with OpenAI, GitHub or the frameworks it recognizes.
+
+## Real-world integration
+
+DevGuard is integrated into the maintainer's existing portfolio website as an automated, report-only security preflight.
+
+- Initial pilot: 14 files scanned, zero findings under the current detection rules.
+- Pull request checks: passed.
+- Main-branch security workflow: passed.
+- Website deployment: passed.
+
+Evidence:
+- [Merged integration](https://github.com/yemzyy/adeyemo-portfolio/pull/1)
+- [Successful security workflow](https://github.com/yemzyy/adeyemo-portfolio/actions/runs/50924985545)
+
+This pilot demonstrates practical usage by the maintainer. It does not establish independent adoption or guarantee application security.
