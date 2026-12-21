@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yemzyy-devguard"
+version = "0.1.0"
+description = "Local-first security release preflight for web repositories"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Yemzyy DevGuard contributors"}]
+keywords = ["security", "developer-tools", "release-preflight", "static-analysis"]
+classifiers = ["Development Status :: 3 - Alpha", "Environment :: Console", "Programming Language :: Python :: 3", "Topic :: Security"]
+
+[project.scripts]
+devguard = "devguard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["devguard*"]
